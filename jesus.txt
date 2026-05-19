@@ -1,0 +1,4 @@
+Nombre: Jesus Ernesto Torres Martinez
+Edad: 21
+Fecha de nacimiento: 04/55/2005
+Color favorito: Azul
